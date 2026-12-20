@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brutal Fitness – Unisex Gym, Thirupapuliyur, Cuddalore</title>
+<meta name="description" content="Brutal Fitness Unisex Gym in Cuddalore. Strength, Cardio, Personal Training, Diet & Nutrition. Open 365 days. Join today, transform tomorrow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05070d; --bg2:#0b1020; --card:#0f1630; --line:#1d2a55;
+  --blue:#1e6bff; --cyan:#35a8ff; --silver:#dfe3ec; --mute:#98a2c0;
+  --red:#e0282e; --gold:#f5c04a; --ok:#19c37d; --warn:#f5a524;
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,"Noto Sans Tamil",system-ui,sans-serif;background:var(--bg);color:var(--silver);line-height:1.55;overflow-x:hidden}
+h1,h2,h3,h4,.display{font-family:"Barlow Condensed","Noto Sans Tamil",sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.05}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{width:min(1180px,92%);margin-inline:auto}
+section{padding:84px 0}
+.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:3px;font-size:.8rem;text-transform:uppercase}
+.title{font-size:clamp(2rem,5vw,3.4rem);font-weight:800;margin:.35rem 0 1rem}
+.title span{color:var(--blue)}
+.lead{color:var(--mute);max-width:640px}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:12px;border:0;font-weight:700;font-size:.95rem;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;box-shadow:0 8px 28px rgba(30,107,255,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(30,107,255,.6)}
+.btn-ghost{background:transparent;color:var(--silver);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--cyan);color:#fff}
+.btn-red{background:var(--red);color:#fff}
+.btn-wa{background:#25d366;color:#04230f}
+.btn-sm{padding:8px 14px;font-size:.8rem;border-radius:9px}
+.btn:disabled{opacity:.6;cursor:wait}
+
+/* NAV */
+header.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(5,7,13,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .container{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Barlow Condensed";font-weight:800;font-size:1.5rem;letter-spacing:1px}
+.brand img{height:44px;width:44px;object-fit:contain}
+.brand b{color:var(--blue)}
+.menu{display:flex;gap:26px;align-items:center}
+.menu a{font-size:.88rem;font-weight:600;color:var(--mute);transition:.2s}
+.menu a:hover{color:#fff}
+.lang{background:var(--card);border:1px solid var(--line);color:var(--silver);padding:6px 12px;border-radius:8px;font-weight:700;cursor:pointer;font-size:.8rem}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.7rem;cursor:pointer}
+
+/* HERO */
+.hero{min-height:100vh;padding-top:120px;display:flex;align-items:center;position:relative;overflow:hidden;
+  background:radial-gradient(900px 500px at 80% 20%,rgba(30,107,255,.35),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(53,168,255,.18),transparent 60%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 60px,rgba(255,255,255,.02) 60px 61px)}
+.hero .container{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-size:clamp(3rem,9vw,6.4rem);font-weight:800;background:linear-gradient(180deg,#fff,#9aa6c4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{font-style:normal;display:block;color:var(--blue);-webkit-text-fill-color:var(--blue);font-size:.55em;letter-spacing:6px}
+.tagline{font-family:"Barlow Condensed";font-size:1.5rem;color:var(--cyan);letter-spacing:2px;margin:14px 0 8px;font-weight:600}
+.hero p{color:var(--mute);max-width:520px;margin-bottom:26px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.pill{border:1px solid var(--line);background:rgba(15,22,48,.7);padding:7px 14px;border-radius:99px;font-size:.78rem;font-weight:600}
+.hero-art{position:relative;display:grid;place-items:center}
+.hero-art .ring{position:absolute;width:min(430px,90%);aspect-ratio:1;border-radius:50%;border:2px dashed rgba(53,168,255,.35);animation:spin 40s linear infinite}
+.hero-art img{width:min(420px,85%);filter:drop-shadow(0 0 40px rgba(30,107,255,.65));position:relative;animation:float 5s ease-in-out infinite}
+.wolf-fallback{width:min(380px,80%);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:7rem;background:radial-gradient(circle,#13306e,#05070d);border:3px solid var(--blue);box-shadow:0 0 60px rgba(30,107,255,.6)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+.stamp{position:absolute;right:2%;top:-4%;width:110px;height:110px;border-radius:50%;border:3px double var(--cyan);display:grid;place-items:center;text-align:center;font-family:"Barlow Condensed";font-weight:800;line-height:1;color:var(--cyan);transform:rotate(12deg);background:rgba(5,7,13,.6)}
+.stamp b{font-size:2rem;display:block}
+
+/* OFFER */
+.offer{padding:0;background:linear-gradient(90deg,#0a1b4d,#1e6bff 50%,#0a1b4d);border-block:1px solid var(--cyan)}
+.offer .container{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding:22px 0}
+.offer h3{font-size:clamp(1.3rem,3vw,2rem)}
+.offer h3 s{color:#ffb3b3;margin-inline:8px}
+.offer h3 strong{color:var(--gold);font-size:1.25em}
+.count{display:flex;gap:10px}
+.count div{background:rgba(5,7,13,.55);border-radius:10px;padding:8px 12px;min-width:62px;text-align:center}
+.count b{font-family:"Barlow Condensed";font-size:1.7rem;display:block;line-height:1}
+.count small{font-size:.65rem;color:#bcd2ff;text-transform:uppercase;letter-spacing:1px}
+.burst{background:var(--red);color:#fff;font-weight:800;padding:10px 18px;transform:rotate(-3deg);border-radius:6px;font-family:"Barlow Condensed";text-transform:uppercase;font-size:1.05rem;text-align:center}
+
+/* FEATURES */
+.features{background:var(--bg2)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:40px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 16px;text-align:center;transition:.3s}
+.fcard:hover{transform:translateY(-6px);border-color:var(--cyan);box-shadow:0 14px 34px rgba(30,107,255,.25)}
+.fcard .ic{font-size:2.2rem;margin-bottom:10px}
+.fcard h4{font-size:1.1rem}
+.fcard p{color:var(--mute);font-size:.8rem;margin-top:6px}
+
+/* PRICING */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:30px 0}
+.tab{background:var(--card);border:1px solid var(--line);color:var(--silver);padding:10px 22px;border-radius:99px;cursor:pointer;font-weight:700;font-size:.85rem;font-family:inherit}
+.tab.on{background:linear-gradient(135deg,var(--blue),var(--cyan));border-color:transparent;color:#fff}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.pcard{background:linear-gradient(180deg,var(--card),#0a0f22);border:1px solid var(--line);border-radius:var(--radius);padding:28px 22px;position:relative;transition:.3s;text-align:center}
+.pcard:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.pcard.best{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue),0 16px 40px rgba(30,107,255,.3)}
+.pcard .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:.7rem;font-weight:800;padding:4px 12px;border-radius:99px;white-space:nowrap}
+.pcard h4{font-size:1.5rem;color:var(--cyan)}
+.price{font-family:"Barlow Condensed";font-size:3rem;font-weight:800;color:#fff;margin:8px 0}
+.price s{display:block;font-size:1.2rem;color:var(--mute)}
+.pcard ul{list-style:none;color:var(--mute);font-size:.85rem;margin:12px 0 20px}
+.pcard li{padding:4px 0}
+.pcard li::before{content:"✔ ";color:var(--ok)}
+.table-wrap{overflow-x:auto;margin-top:46px;border:1px solid var(--line);border-radius:var(--radius)}
+table.plan{width:100%;border-collapse:collapse;min-width:640px}
+table.plan th{background:#8a1118;color:#fff;font-family:"Barlow Condensed";letter-spacing:1px;padding:14px;text-transform:uppercase}
+table.plan td{padding:16px 12px;text-align:center;border-top:1px solid var(--line);font-weight:700}
+table.plan td:first-child{text-align:left;color:var(--cyan);font-family:"Barlow Condensed";font-size:1.2rem;text-transform:uppercase}
+table.plan small{display:block;color:var(--gold);font-size:.7rem;font-weight:600}
+table.plan s{color:var(--mute);font-weight:400;font-size:.8rem;margin-right:4px}
+.women{margin-top:46px;border-radius:var(--radius);padding:34px;background:linear-gradient(120deg,#3a0b14,#1a0710 50%,#0f1630);border:1px solid #6e1a2a;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.women h3{font-size:2rem;color:#ff6b7a}
+.women .wp{display:flex;gap:16px;flex-wrap:wrap}
+.women .wp div{background:rgba(255,255,255,.06);border-radius:12px;padding:14px 22px;text-align:center}
+.women .wp b{font-family:"Barlow Condensed";font-size:2.2rem;color:#fff;display:block;line-height:1}
+.women .wp small{color:var(--mute)}
+
+/* ABOUT / TRAINERS */
+.about .container{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.photo{aspect-ratio:4/3;border-radius:var(--radius);background:linear-gradient(135deg,#0a1b4d,#05070d);border:1px solid var(--line);display:grid;place-items:center;font-size:5rem;overflow:hidden;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+.ticks{list-style:none;margin:18px 0 26px}
+.ticks li{padding:6px 0;color:var(--silver)}
+.ticks li::before{content:"⚡ ";color:var(--cyan)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:50px}
+.stat{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 8px}
+.stat b{font-family:"Barlow Condensed";font-size:2.6rem;color:var(--cyan);display:block;line-height:1}
+.stat small{color:var(--mute);text-transform:uppercase;letter-spacing:1px;font-size:.7rem}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:40px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center}
+.tcard .ph{aspect-ratio:1;background:linear-gradient(160deg,#10306e,#05070d);display:grid;place-items:center;font-size:4rem}
+.tcard .ph img{width:100%;height:100%;object-fit:cover}
+.tcard div.i{padding:16px}
+.tcard h4{font-size:1.25rem}.tcard p{color:var(--mute);font-size:.82rem}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.gallery .photo{aspect-ratio:1;font-size:3rem}
+
+/* CONTACT */
+.contact .container{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.form,.info{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+label{display:block;font-size:.78rem;color:var(--mute);margin:14px 0 6px;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+input,select,textarea{width:100%;background:#080d1f;border:1px solid var(--line);color:#fff;padding:12px 14px;border-radius:10px;font-family:inherit;font-size:.95rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+select option{background:#080d1f}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btn{width:100%;margin-top:20px}
+.info .item{display:flex;gap:14px;margin-bottom:20px}
+.info .item .ic{font-size:1.5rem;width:48px;height:48px;flex:none;display:grid;place-items:center;background:#0d1a42;border-radius:12px}
+.info h4{font-size:1.05rem}.info p,.info a{color:var(--mute);font-size:.92rem}
+.phone{font-family:"Barlow Condensed";font-size:1.8rem;color:#fff!important;font-weight:800;letter-spacing:1px}
+iframe.map{width:100%;height:240px;border:0;border-radius:12px;margin-top:6px;filter:invert(.92) hue-rotate(180deg) saturate(.8)}
+
+footer{background:#03050a;border-top:1px solid var(--line);padding:34px 0;text-align:center;color:var(--mute);font-size:.85rem}
+footer .brand{justify-content:center;margin-bottom:10px}
+.float{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:12px;z-index:40}
+.float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 8px 24px rgba(0,0,0,.5);transition:.2s}
+.float a:hover{transform:scale(1.1)}
+.float .w{background:#25d366}.float .c{background:var(--blue)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(120px);background:#0f1630;border:1px solid var(--cyan);color:#fff;padding:12px 22px;border-radius:12px;z-index:200;transition:.4s;max-width:90vw}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.toast.err{border-color:var(--red)}
+
+/* ============ ADMIN ============ */
+#admin{display:none;min-height:100vh;background:#070b17}
+body.is-admin #site{display:none}
+body.is-admin #admin{display:block}
+.a-top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#0a1226;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30;gap:10px}
+.a-wrap{display:grid;grid-template-columns:210px 1fr;min-height:calc(100vh - 60px)}
+.a-side{background:#0a1226;border-right:1px solid var(--line);padding:16px 10px}
+.a-side button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--mute);padding:12px 14px;border-radius:10px;font-weight:600;cursor:pointer;font-family:inherit;font-size:.9rem;margin-bottom:4px}
+.a-side button.on,.a-side button:hover{background:#13214a;color:#fff}
+.a-main{padding:22px;overflow-x:hidden}
+.a-main h2{font-size:2rem;margin-bottom:18px}
+.pane{display:none}.pane.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:22px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi small{color:var(--mute);text-transform:uppercase;letter-spacing:1px;font-size:.68rem}
+.kpi b{font-family:"Barlow Condensed";font-size:2rem;display:block;color:#fff;line-height:1.1}
+.kpi.g b{color:var(--ok)}.kpi.r b{color:#ff6b6b}.kpi.b b{color:var(--cyan)}.kpi.y b{color:var(--gold)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:18px}
+.panel h3{font-size:1.2rem;margin-bottom:12px;color:var(--cyan)}
+.cols{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.chart{display:flex;align-items:flex-end;gap:8px;height:190px;padding-top:10px}
+.chart .bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:.62rem;color:var(--mute)}
+.chart .bar i{width:100%;background:linear-gradient(180deg,var(--cyan),var(--blue));border-radius:6px 6px 0 0;min-height:2px;display:block}
+.chart .bar span{margin-top:4px}
+.chart .bar em{font-style:normal;color:#fff;font-size:.6rem;margin-bottom:2px}
+.bars .rowb{margin:10px 0}
+.bars .rowb div{display:flex;justify-content:space-between;font-size:.82rem;margin-bottom:4px}
+.bars .rowb i{display:block;height:8px;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:6px}
+.tbl{overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:680px}
+.tbl th{text-align:left;color:var(--mute);font-size:.7rem;text-transform:uppercase;letter-spacing:1px;padding:10px 8px;border-bottom:1px solid var(--line)}
+.tbl td{padding:10px 8px;border-bottom:1px solid #121c3d;vertical-align:middle}
+.badge{padding:3px 10px;border-radius:99px;font-size:.68rem;font-weight:800;text-transform:uppercase}
+.b-Active{background:rgba(25,195,125,.15);color:var(--ok)}
+.b-Expiring{background:rgba(245,165,36,.15);color:var(--warn)}
+.b-Expired{background:rgba(224,40,46,.18);color:#ff6b6b}
+.b-New{background:rgba(53,168,255,.15);color:var(--cyan)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.toolbar input,.toolbar select{width:auto;flex:1;min-width:130px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:100;display:none;place-items:center;padding:14px;overflow:auto}
+.modal.on{display:grid}
+.modal .box{background:var(--card);border:1px solid var(--cyan);border-radius:16px;padding:24px;width:min(560px,100%);max-height:92vh;overflow:auto}
+.modal h3{font-size:1.5rem;margin-bottom:6px}
+.quote{background:#081030;border:1px dashed var(--blue);border-radius:12px;padding:14px;margin-top:14px;font-size:.9rem}
+.quote b{color:var(--gold)}
+.login{max-width:380px;margin:12vh auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px;text-align:center}
+.hide{display:none!important}
+.muted{color:var(--mute);font-size:.85rem}
+
+@media(max-width:900px){
+  .hero .container,.about .container,.contact .container,.cols,.women{grid-template-columns:1fr}
+  .hero-art{order:-1}.stamp{display:none}
+  .stats{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}
+  .burger{display:block}
+  .menu{position:fixed;inset:68px 0 auto 0;background:#05070d;flex-direction:column;padding:22px;gap:18px;border-bottom:1px solid var(--line);display:none}
+  .menu.open{display:flex}
+  .a-wrap{grid-template-columns:1fr}
+  .a-side{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line);padding:8px;position:sticky;top:60px;z-index:20}
+  .a-side button{white-space:nowrap;width:auto;margin:0 4px 0 0}
+  section{padding:64px 0}
+}
+@media(max-width:520px){.row2{grid-template-columns:1fr}.count div{min-width:54px}}
+</style>
+</head>
+<body>
+
+<!-- ======================= PUBLIC WEBSITE ======================= -->
+<div id="site">
+<header class="nav">
+  <div class="container">
+    <a href="#home" class="brand"><img src="logo.png" alt="" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'🐺'}))">BRUTAL <b>FITNESS</b></a>
+    <nav class="menu" id="menu">
+      <a href="#home" data-i18n="n_home">Home</a>
+      <a href="#features" data-i18n="n_why">Why Us</a>
+      <a href="#pricing" data-i18n="n_plans">Plans</a>
+      <a href="#trainers" data-i18n="n_train">Trainers</a>
+      <a href="#contact" data-i18n="n_contact">Contact</a>
+      <button class="lang" id="langBtn">தமிழ்</button>
+      <a class="btn btn-primary btn-sm" href="#contact" data-i18n="join">Join Now</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div>
+      <div class="eyebrow" data-i18n="h_eye">Unisex Gym • Cuddalore</div>
+      <h1>Brutal<em>Fitness</em></h1>
+      <div class="tagline" data-i18n="h_tag">JOIN TODAY. TRANSFORM TOMORROW.</div>
+      <p data-i18n="h_p">Modern equipment, expert trainers, diet guidance and a healthy environment for men and women. Strength, Cardio and Personal Training under one roof, open all 365 days.</p>
+      <div class="cta">
+        <a href="#contact" class="btn btn-primary" data-i18n="join">Join Now</a>
+        <a href="#pricing" class="btn btn-ghost" data-i18n="h_view">View Plans</a>
+        <a href="tel:+919384379577" class="btn btn-ghost">📞 93843 79577</a>
+      </div>
+      <div class="pills"><span class="pill">💪 Strength</span><span class="pill">❤️ Cardio</span><span class="pill">🏋️ Personal Training</span><span class="pill">🥗 Diet &amp; Nutrition</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="ring"></div>
+      <img src="logo.png" alt="Brutal Fitness wolf logo" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'wolf-fallback',textContent:'🐺'}))">
+      <div class="stamp"><div>ALL DAYS OPEN<b>365</b>DAYS</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="offer" id="offer">
+  <div class="container">
+    <div>
+      <div class="eyebrow" style="color:#bcd2ff" data-i18n="o_eye">🎉 Now New Year Offer</div>
+      <h3><span data-i18n="o_str">Strength only</span> <s id="oldPrice">₹999/-</s> <strong id="newPrice">₹799/-</strong> <span data-i18n="o_only">only</span></h3>
+    </div>
+    <div class="count" id="count"></div>
+    <div class="burst"><span data-i18n="o_valid">Offer valid till</span><br><span id="offerEnd">15 January 2027</span><br><small data-i18n="o_hurry">Hurry up! Join now!</small></div>
+  </div>
+</div>
+
+<section class="features" id="features">
+  <div class="container center">
+    <div class="eyebrow" data-i18n="f_eye">Why Brutal Fitness</div>
+    <h2 class="title"><span data-i18n="f_t1">Built for</span> <span style="color:#fff" data-i18n="f_t2">real results</span></h2>
+    <p class="lead" data-i18n="f_p">Everything you need to train hard, eat right and stay consistent.</p>
+    <div class="fgrid">
+      <div class="fcard"><div class="ic">🏋️</div><h4 data-i18n="f1">Modern Equipments</h4><p data-i18n="f1p">Latest machines and free weights</p></div>
+      <div class="fcard"><div class="ic">👫</div><h4 data-i18n="f2">Unisex Gym</h4><p data-i18n="f2p">Safe space for men and women</p></div>
+      <div class="fcard"><div class="ic">🧑‍🏫</div><h4 data-i18n="f3">Expert Trainers</h4><p data-i18n="f3p">Certified, friendly guidance</p></div>
+      <div class="fcard"><div class="ic">🥤</div><h4 data-i18n="f4">Diet &amp; Nutrition</h4><p data-i18n="f4p">Meal plans for your goal</p></div>
+      <div class="fcard"><div class="ic">🙋‍♀️</div><h4 data-i18n="f5">Female Trainer</h4><p data-i18n="f5p">Dedicated trainer for women</p></div>
+      <div class="fcard"><div class="ic">💚</div><h4 data-i18n="f6">Healthy Environment</h4><p data-i18n="f6p">Clean, airy, motivating</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <div class="center">
+      <div class="eyebrow" data-i18n="p_eye">Membership Plans</div>
+      <h2 class="title"><span data-i18n="p_t1">Choose your</span> <span data-i18n="p_t2">plan</span></h2>
+      <p class="lead" data-i18n="p_p">Simple prices in INR. Pick the duration that suits you. 1-year plans include 1 extra month free.</p>
+    </div>
+    <div class="tabs" id="durTabs"></div>
+    <div class="pgrid" id="pgrid"></div>
+    <div class="table-wrap"><table class="plan" id="ptable"></table></div>
+    <div class="women">
+      <div>
+        <div class="eyebrow" style="color:#ff9aa5" data-i18n="w_eye">Exclusive for women</div>
+        <h3 data-i18n="w_t">Ladies Special Memberships</h3>
+        <p class="muted" data-i18n="w_p">With a dedicated female trainer for women's training.</p>
+      </div>
+      <div class="wp" id="womenPrices"></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about" style="background:var(--bg2)">
+  <div class="container">
+    <div class="photo"><img src="images/gym.jpg" alt="Brutal Fitness gym floor" onerror="this.remove()">🏋️</div>
+    <div>
+      <div class="eyebrow" data-i18n="a_eye">About us</div>
+      <h2 class="title"><span data-i18n="a_t1">Unleash the</span> <span data-i18n="a_t2">beast within</span></h2>
+      <p class="lead" data-i18n="a_p">Brutal Fitness is a unisex gym in Thirupapuliyur, Cuddalore. Whether you want to build muscle, lose weight or just get active, our trainers design a plan around you.</p>
+      <ul class="ticks">
+        <li data-i18n="a1">Strength, Cardio and Personal Training programs</li>
+        <li data-i18n="a2">Couple packages and women-only offers</li>
+        <li data-i18n="a3">Diet and nutrition guidance from experts</li>
+        <li data-i18n="a4">Open all 365 days of the year</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary" data-i18n="a_btn">Book a free visit</a>
+    </div>
+  </div>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><b>365</b><small data-i18n="s1">Days open</small></div>
+      <div class="stat"><b>3</b><small data-i18n="s2">Training programs</small></div>
+      <div class="stat"><b>100%</b><small data-i18n="s3">Unisex friendly</small></div>
+      <div class="stat"><b>1:1</b><small data-i18n="s4">Personal training</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="trainers">
+  <div class="container center">
+    <div class="eyebrow" data-i18n="t_eye">Our team</div>
+    <h2 class="title"><span data-i18n="t_t1">Meet the</span> <span data-i18n="t_t2">trainers</span></h2>
+    <div class="tgrid">
+      <div class="tcard"><div class="ph"><img src="images/trainer1.jpg" alt="" onerror="this.remove()">💪</div><div class="i"><h4>Head Coach</h4><p data-i18n="tr1">Strength &amp; Bodybuilding</p></div></div>
+      <div class="tcard"><div class="ph"><img src="images/trainer2.jpg" alt="" onerror="this.remove()">🏃</div><div class="i"><h4>Cardio Coach</h4><p data-i18n="tr2">Fat loss &amp; Endurance</p></div></div>
+      <div class="tcard"><div class="ph"><img src="images/trainer3.jpg" alt="" onerror="this.remove()">🧘‍♀️</div><div class="i"><h4>Female Trainer</h4><p data-i18n="tr3">Women's training &amp; Diet</p></div></div>
+    </div>
+    <div class="gallery">
+      <div class="photo"><img src="images/g1.jpg" alt="" onerror="this.remove()">🏋️</div>
+      <div class="photo"><img src="images/g2.jpg" alt="" onerror="this.remove()">🔥</div>
+      <div class="photo"><img src="images/g3.jpg" alt="" onerror="this.remove()">🥇</div>
+      <div class="photo"><img src="images/g4.jpg" alt="" onerror="this.remove()">⚡</div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" style="background:var(--bg2)">
+  <div class="container">
+    <form class="form" id="leadForm">
+      <div class="eyebrow" data-i18n="c_eye">Join now</div>
+      <h2 class="title" style="font-size:2.4rem"><span data-i18n="c_t1">Start your</span> <span data-i18n="c_t2">journey</span></h2>
+      <label data-i18n="c_name">Full name</label><input name="name" required placeholder="Your name">
+      <div class="row2">
+        <div><label data-i18n="c_phone">Phone / WhatsApp</label><input name="phone" required inputmode="numeric" pattern="[0-9+ ]{10,14}" placeholder="98765 43210"></div>
+        <div><label data-i18n="c_plan">Interested plan</label><select name="plan" id="leadPlan"></select></div>
+      </div>
+      <label data-i18n="c_goal">Your goal</label>
+      <select name="goal"><option>Weight loss</option><option>Muscle gain</option><option>Strength</option><option>General fitness</option><option>Personal training</option></select>
+      <button class="btn btn-primary" id="leadBtn" type="submit" data-i18n="c_send">Send enquiry</button>
+      <p class="muted" style="margin-top:10px" data-i18n="c_note">We will call you back shortly.</p>
+    </form>
+    <div class="info">
+      <div class="item"><div class="ic">📞</div><div><h4 data-i18n="c_call">Call us</h4><a class="phone" href="tel:+919384379577">93843 79577</a><br><a class="phone" href="tel:+919384786322">93847 86322</a></div></div>
+      <div class="item"><div class="ic">📍</div><div><h4 data-i18n="c_addr">Address</h4><p>#14, Babu Rao Street, Muthaiya Nagar, Thirupapuliyur, Cuddalore – 607 002</p></div></div>
+      <div class="item"><div class="ic">🕒</div><div><h4 data-i18n="c_hrs">Timings</h4><p data-i18n="c_hrsp">Open all 365 days</p></div></div>
+      <iframe class="map" loading="lazy" title="Map" src="https://www.google.com/maps?q=Babu+Rao+Street+Muthaiya+Nagar+Thirupapuliyur+Cuddalore&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="brand">BRUTAL <b>FITNESS</b> • UNISEX</div>
+    <p>Strength • Cardio • Personal Training</p>
+    <p style="margin-top:10px">© <span id="yr"></span> Brutal Fitness. All rights reserved. · <a href="#admin" id="adminLink" style="color:var(--blue)">Admin</a></p>
+  </div>
+</footer>
+<div class="float">
+  <a class="w" href="https://wa.me/919384379577?text=Hi%20Brutal%20Fitness%2C%20I%20want%20to%20know%20about%20membership" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+  <a class="c" href="tel:+919384379577" aria-label="Call">📞</a>
+</div>
+</div>
+
+<!-- ======================= ADMIN PANEL ======================= -->
+<div id="admin">
+  <div class="a-top">
+    <div class="brand">BRUTAL <b>FITNESS</b> <span class="muted">Admin</span></div>
+    <div style="display:flex;gap:8px"><a href="#" class="btn btn-ghost btn-sm" id="toSite">← Website</a><button class="btn btn-red btn-sm hide" id="logoutBtn">Logout</button></div>
+  </div>
+
+  <div id="loginBox" class="login">
+    <h2 style="font-size:2rem">Admin Login</h2>
+    <p class="muted">Owner / staff access only</p>
+    <input type="password" id="pw" placeholder="Password" style="margin:18px 0">
+    <button class="btn btn-primary" style="width:100%" id="loginBtn">Login</button>
+  </div>
+
+  <div class="a-wrap hide" id="app">
+    <aside class="a-side" id="side">
+      <button data-p="dash" class="on">📊 Dashboard</button>
+      <button data-p="members">👥 Members</button>
+      <button data-p="fees">💳 Fees</button>
+      <button data-p="remind">⏰ Reminders</button>
+      <button data-p="leads">📨 Enquiries</button>
+      <button data-p="reports">📄 Reports</button>
+      <button data-p="plans">⚙️ Plans &amp; Offers</button>
+    </aside>
+    <main class="a-main">
+
+      <div class="pane on" id="p-dash">
+        <h2>Dashboard</h2>
+        <div class="kpis" id="kpis"></div>
+        <div class="cols">
+          <div class="panel"><h3>Monthly income (last 12 months)</h3><div class="chart" id="chart"></div></div>
+          <div class="panel"><h3>Members by plan</h3><div class="bars" id="planBars"></div><h3 style="margin-top:18px">Payment mode</h3><div class="bars" id="modeBars"></div></div>
+        </div>
+        <div class="panel"><h3>Expiring in 7 days</h3><div class="tbl" id="expList"></div></div>
+      </div>
+
+      <div class="pane" id="p-members">
+        <h2>Members</h2>
+        <div class="toolbar">
+          <input id="mSearch" placeholder="Search name / phone / ID">
+          <select id="mStatus"><option value="">All status</option><option>Active</option><option>Expiring</option><option>Expired</option><option>New</option></select>
+          <select id="mPlan"><option value="">All plans</option></select>
+          <select id="mGender"><option value="">All</option><option>Male</option><option>Female</option></select>
+          <button class="btn btn-primary btn-sm" id="addMemberBtn">+ Add member</button>
+        </div>
+        <div class="panel tbl" id="memList"></div>
+      </div>
+
+      <div class="pane" id="p-fees">
+        <h2>Fee generation</h2>
+        <div class="panel" style="max-width:640px">
+          <label>Member</label><input list="memOpts" id="fMember" placeholder="Type name or ID"><datalist id="memOpts"></datalist>
+          <div class="row2">
+            <div><label>Payment type</label><select id="fType"><option value="New">New admission</option><option value="Renewal">Renewal</option><option value="Balance">Pending balance</option></select></div>
+            <div><label>Date</label><input type="date" id="fDate"></div>
+          </div>
+          <div class="row2" id="fPlanRow">
+            <div><label>Plan</label><select id="fPlan"></select></div>
+            <div><label>Duration</label><select id="fMonths"></select></div>
+          </div>
+          <div class="quote" id="fQuote">Select a member and plan to see the fee.</div>
+          <div class="row2">
+            <div><label>Amount paid (₹)</label><input type="number" id="fPaid" min="1"></div>
+            <div><label>Payment mode</label><select id="fMode"><option>Cash</option><option>UPI</option><option>Card</option></select></div>
+          </div>
+          <button class="btn btn-primary" style="width:100%;margin-top:18px" id="fPay">Generate receipt &amp; save</button>
+          <div id="fResult"></div>
+        </div>
+      </div>
+
+      <div class="pane" id="p-remind">
+        <h2>Fee reminders</h2>
+        <p class="muted" style="margin-bottom:12px">Auto WhatsApp reminders run daily at 9:00 AM: 7 days before, 3 days before, expiry day and 3 days after. Pending balances get a weekly reminder.</p>
+        <div class="panel tbl" id="remList"></div>
+      </div>
+
+      <div class="pane" id="p-leads"><h2>Website enquiries</h2><div class="panel tbl" id="leadList"></div></div>
+
+      <div class="pane" id="p-reports">
+        <h2>Reports</h2>
+        <div class="panel" style="max-width:560px">
+          <h3>Monthly income PDF</h3>
+          <div class="row2"><div><label>Month</label><select id="rMonth"></select></div><div><label>Year</label><select id="rYear"></select></div></div>
+          <button class="btn btn-primary" style="margin-top:16px" id="rBtn">Generate PDF</button>
+          <div id="rResult" style="margin-top:14px"></div>
+        </div>
+        <div class="panel" style="max-width:560px">
+          <h3>Add expense</h3>
+          <div class="row2"><div><label>Category</label><select id="eCat"><option>Rent</option><option>Salary</option><option>Electricity</option><option>Equipment</option><option>Other</option></select></div><div><label>Amount (₹)</label><input type="number" id="eAmt"></div></div>
+          <label>Note</label><input id="eNote">
+          <button class="btn btn-ghost" style="margin-top:14px" id="eBtn">Save expense</button>
+        </div>
+      </div>
+
+      <div class="pane" id="p-plans">
+        <h2>Plans &amp; offers</h2>
+        <div class="cols">
+          <div class="panel"><h3>Update plan price</h3>
+            <label>Plan</label><select id="spPlan"></select>
+            <div class="row2"><div><label>Months</label><select id="spMonths"></select></div><div><label>New price (₹)</label><input type="number" id="spPrice"></div></div>
+            <button class="btn btn-primary btn-sm" style="margin-top:14px" id="spBtn">Save price</button></div>
+          <div class="panel"><h3>Add offer</h3>
+            <label>Plan</label><select id="soPlan"></select>
+            <div class="row2"><div><label>Months</label><select id="soMonths"></select></div><div><label>Offer price (₹)</label><input type="number" id="soPrice"></div></div>
+            <div class="row2"><div><label>Start</label><input type="date" id="soStart"></div><div><label>End</label><input type="date" id="soEnd"></div></div>
+            <label>Label</label><input id="soLabel" value="Offer">
+            <button class="btn btn-primary btn-sm" style="margin-top:14px" id="soBtn">Save offer</button></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- member modal -->
+<div class="modal" id="mModal"><div class="box">
+  <h3>Add member</h3>
+  <label>Name</label><input id="mmName">
+  <div class="row2"><div><label>Phone / WhatsApp</label><input id="mmPhone" inputmode="numeric"></div><div><label>Gender</label><select id="mmGender"><option>Male</option><option>Female</option></select></div></div>
+  <div class="row2"><div><label>Age</label><input id="mmAge" type="number"></div><div><label>Trainer</label><input id="mmTrainer"></div></div>
+  <label>Address</label><input id="mmAddr">
+  <label>Notes</label><input id="mmNotes">
+  <div style="display:flex;gap:10px;margin-top:18px"><button class="btn btn-primary" id="mmSave">Save</button><button class="btn btn-ghost" data-close>Cancel</button></div>
+</div></div>
+<div class="modal" id="lModal"><div class="box"><h3 id="lTitle">Ledger</h3><div class="tbl" id="lBody"></div><button class="btn btn-ghost btn-sm" style="margin-top:14px" data-close>Close</button></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ======================= CONFIG ======================= */
+const API = "https://script.google.com/macros/s/AKfycbytLVC-MlKxbM6ybHYPDRiCU2YovF67Vq3fbEF_iTDlKXHBwPvh2eXxRWiL-Dm59JIGzw/exec";
+const OFFER_END = new Date("2027-01-15T23:59:59+05:30");
+const MAIN_PLANS = ["Strength","Strength + Cardio","Couple Package"];
+const FALLBACK = [
+ ["Strength",1,999,0],["Strength",3,2499,0],["Strength",6,4999,0],["Strength",12,9999,1],
+ ["Strength + Cardio",1,1499,0],["Strength + Cardio",3,3999,0],["Strength + Cardio",6,7999,0],["Strength + Cardio",12,14999,1],
+ ["Couple Package",1,2499,0],["Couple Package",3,6999,0],["Couple Package",6,13999,0],["Couple Package",12,24999,1],
+ ["Women Exclusive",3,3999,0],["Women Exclusive",12,8888,0]
+].map(a=>({plan:a[0],months:a[1],price:a[2],bonusMonths:a[3],offerPrice:(a[0]==="Strength"&&a[1]===1&&new Date()<=OFFER_END)?799:null,offerLabel:"New Year Offer",offerEnds:"2027-01-15"}));
+let PLANS = FALLBACK;
+
+/* ======================= HELPERS ======================= */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const inr=n=>"₹"+Number(n||0).toLocaleString("en-IN");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(msg,err){const t=$("#toast");t.textContent=msg;t.className="toast show"+(err?" err":"");clearTimeout(toast.t);toast.t=setTimeout(()=>t.className="toast",3800)}
+async function post(body){
+  const r=await fetch(API,{method:"POST",body:JSON.stringify(body)});
+  const j=await r.json(); if(!j.ok) throw new Error(j.error||"Request failed"); return j.data;
+}
+async function api(action,data){
+  try{return await post({action,data,token:sessionStorage.getItem("bf_token")})}
+  catch(e){ if(/Unauthorized/i.test(e.message)) logout(); throw e }
+}
+function busy(btn,on){btn.disabled=on;btn.dataset.t=on?btn.textContent:btn.dataset.t;if(on)btn.textContent="Please wait…";else btn.textContent=btn.dataset.t}
+const fmtD=d=>d?new Date(d+"T00:00:00").toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"}):"-";
+const today=()=>new Date(Date.now()+19800000).toISOString().slice(0,10);
+
+/* ======================= i18n ======================= */
+const TA={
+ n_home:"முகப்பு",n_why:"சிறப்புகள்",n_plans:"கட்டணங்கள்",n_train:"பயிற்சியாளர்கள்",n_contact:"தொடர்பு",join:"இப்போதே சேருங்கள்",
+ h_eye:"ஆண் பெண் இருபாலருக்கான ஜிம் • கடலூர்",h_tag:"இன்றே சேருங்கள். நாளை மாறுங்கள்.",
+ h_p:"நவீன உபகரணங்கள், அனுபவமிக்க பயிற்சியாளர்கள், டயட் வழிகாட்டுதல். ஸ்ட்ரெங்த், கார்டியோ, தனிப்பயிற்சி அனைத்தும் ஒரே இடத்தில். ஆண்டு முழுவதும் 365 நாட்களும் திறந்திருக்கும்.",
+ h_view:"கட்டணங்களைப் பார்",o_eye:"🎉 புத்தாண்டு சிறப்பு சலுகை",o_str:"ஸ்ட்ரெங்த் மட்டும்",o_only:"மட்டுமே",o_valid:"சலுகை முடிவு",o_hurry:"விரைந்திடுங்கள்!",
+ f_eye:"ஏன் பிரூட்டல் பிட்னஸ்",f_t1:"உண்மையான",f_t2:"முடிவுகளுக்காக",f_p:"கடினமாக பயிற்சி செய்ய, சரியாக சாப்பிட தேவையான அனைத்தும்.",
+ f1:"நவீன உபகரணங்கள்",f1p:"புதிய இயந்திரங்கள், ஃப்ரீ வெயிட்ஸ்",f2:"இருபாலர் ஜிம்",f2p:"ஆண் பெண் இருவருக்கும் பாதுகாப்பு",f3:"அனுபவமிக்க பயிற்சியாளர்கள்",f3p:"நட்பான வழிகாட்டுதல்",
+ f4:"டயட் & ஊட்டச்சத்து",f4p:"உங்கள் இலக்குக்கான உணவு திட்டம்",f5:"பெண் பயிற்சியாளர்",f5p:"பெண்களுக்கு தனி பயிற்சியாளர்",f6:"ஆரோக்கிய சூழல்",f6p:"சுத்தமான, உற்சாகமான இடம்",
+ p_eye:"உறுப்பினர் கட்டணங்கள்",p_t1:"உங்கள்",p_t2:"திட்டத்தை தேர்வு செய்க",p_p:"எளிய கட்டணங்கள். 1 வருட திட்டத்தில் 1 மாதம் இலவசம்.",
+ w_eye:"பெண்களுக்கு மட்டும்",w_t:"பெண்களுக்கான சிறப்பு திட்டங்கள்",w_p:"பெண்களுக்கான தனி பெண் பயிற்சியாளருடன்.",
+ a_eye:"எங்களை பற்றி",a_t1:"உங்களுக்குள் இருக்கும்",a_t2:"வலிமையை வெளிக்கொணருங்கள்",
+ a_p:"பிரூட்டல் பிட்னஸ் கடலூர் திருப்பாப்புலியூரில் உள்ள இருபாலர் ஜிம். உங்கள் இலக்குக்கேற்ப திட்டம் வடிவமைக்கிறோம்.",
+ a1:"ஸ்ட்ரெங்த், கார்டியோ, தனிப்பயிற்சி",a2:"கப்பிள் மற்றும் பெண்களுக்கான சலுகைகள்",a3:"டயட் & ஊட்டச்சத்து ஆலோசனை",a4:"ஆண்டு முழுவதும் 365 நாட்களும் திறந்திருக்கும்",a_btn:"இலவசமாக பார்வையிடுங்கள்",
+ s1:"திறந்த நாட்கள்",s2:"பயிற்சி திட்டங்கள்",s3:"இருபாலர் நட்பு",s4:"தனிப்பயிற்சி",
+ t_eye:"எங்கள் குழு",t_t1:"எங்கள்",t_t2:"பயிற்சியாளர்கள்",tr1:"ஸ்ட்ரெங்த் & பாடிபில்டிங்",tr2:"கொழுப்பு குறைப்பு & சகிப்புத்தன்மை",tr3:"பெண்கள் பயிற்சி & டயட்",
+ c_eye:"இப்போதே சேருங்கள்",c_t1:"உங்கள் பயணத்தை",c_t2:"தொடங்குங்கள்",c_name:"முழு பெயர்",c_phone:"தொலைபேசி / வாட்ஸ்அப்",c_plan:"விருப்பமான திட்டம்",c_goal:"உங்கள் இலக்கு",
+ c_send:"விசாரணை அனுப்பு",c_note:"விரைவில் உங்களை அழைப்போம்.",c_call:"அழைக்க",c_addr:"முகவரி",c_hrs:"நேரம்",c_hrsp:"ஆண்டு முழுவதும் 365 நாட்களும் திறந்திருக்கும்"
+};
+let lang=localStorage.getItem("bf_lang")||"en";
+function applyLang(){
+  document.documentElement.lang=lang;
+  $$("[data-i18n]").forEach(el=>{ if(!el.dataset.en) el.dataset.en=el.innerHTML; el.innerHTML= lang==="ta" && TA[el.dataset.i18n] ? TA[el.dataset.i18n] : el.dataset.en });
+  $("#langBtn").textContent= lang==="ta"?"English":"தமிழ்";
+}
+$("#langBtn").onclick=()=>{lang=lang==="en"?"ta":"en";localStorage.setItem("bf_lang",lang);applyLang()};
+
+/* ======================= PUBLIC SITE ======================= */
+$("#yr").textContent=new Date().getFullYear();
+$("#burger").onclick=()=>$("#menu").classList.toggle("open");
+$$("#menu a").forEach(a=>a.addEventListener("click",()=>$("#menu").classList.remove("open")));
+
+function tick(){
+  const left=OFFER_END-new Date();
+  const box=$("#count");
+  if(left<=0){ $("#offer").style.display="none"; return }
+  const d=Math.floor(left/864e5),h=Math.floor(left/36e5)%24,m=Math.floor(left/6e4)%60,s=Math.floor(left/1e3)%60;
+  box.innerHTML=[["Days",d],["Hrs",h],["Min",m],["Sec",s]].map(x=>`<div><b>${String(x[1]).padStart(2,"0")}</b><small>${x[0]}</small></div>`).join("");
+}
+setInterval(tick,1000);tick();
+
+let curDur=1;
+function renderPricing(){
+  const so=PLANS.find(p=>p.plan==="Strength"&&+p.months===1&&p.offerPrice);
+  if(so){$("#oldPrice").textContent=inr(so.price)+"/-";$("#newPrice").textContent=inr(so.offerPrice)+"/-";
+    if(so.offerEnds)$("#offerEnd").textContent=new Date(so.offerEnds+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})}
+  else if(!PLANS.some(p=>p.offerPrice)) $("#offer").style.display="none";
+
+  const durs=[1,3,6,12];
+  $("#durTabs").innerHTML=durs.map(d=>`<button class="tab ${d===curDur?"on":""}" data-d="${d}">${d===12?"1 Year":d+" Month"+(d>1?"s":"")}</button>`).join("");
+  $$("#durTabs .tab").forEach(b=>b.onclick=()=>{curDur=+b.dataset.d;renderPricing()});
+
+  const icons={"Strength":"💪","Strength + Cardio":"❤️","Couple Package":"👫"};
+  $("#pgrid").innerHTML=MAIN_PLANS.map((n,i)=>{
+    const p=PLANS.find(x=>x.plan===n&&+x.months===curDur); if(!p) return "";
+    const cur=p.offerPrice||p.price;
+    return `<div class="pcard ${n==="Strength + Cardio"?"best":""}">${n==="Strength + Cardio"?'<span class="tag">MOST POPULAR</span>':""}
+      <h4>${icons[n]} ${esc(n)}</h4><div class="price">${p.offerPrice?`<s>${inr(p.price)}</s>`:""}${inr(cur)}<small style="font-size:.9rem;color:var(--mute)">/-</small></div>
+      <ul><li>${curDur===12?"1 Year":curDur+" Month"+(curDur>1?"s":"")} access</li>${p.bonusMonths?`<li>+${p.bonusMonths} month free</li>`:""}<li>Expert trainer support</li><li>${n==="Couple Package"?"For 2 members":"Diet guidance"}</li></ul>
+      <a href="#contact" class="btn ${n==="Strength + Cardio"?"btn-primary":"btn-ghost"}" onclick="pickPlan('${esc(n)}')">Choose plan</a></div>`}).join("");
+
+  let t=`<thead><tr><th style="text-align:left">Membership Plan</th><th>1 Month</th><th>3 Months</th><th>6 Months</th><th>1 Year</th></tr></thead><tbody>`;
+  MAIN_PLANS.forEach(n=>{ t+=`<tr><td>${icons[n]} ${esc(n)}</td>`+durs.map(d=>{const p=PLANS.find(x=>x.plan===n&&+x.months===d); if(!p)return"<td>-</td>";
+    return `<td>${p.offerPrice?`<s>${inr(p.price)}</s>`:""}${inr(p.offerPrice||p.price)}/-${p.bonusMonths?`<small>+${p.bonusMonths} MONTH ADDITION</small>`:""}</td>`}).join("")+"</tr>"});
+  $("#ptable").innerHTML=t+"</tbody>";
+
+  $("#womenPrices").innerHTML=PLANS.filter(p=>p.plan==="Women Exclusive").map(p=>`<div><b>${inr(p.offerPrice||p.price)}</b><small>${p.months===12?"12 Months":p.months+" Months"}</small></div>`).join("");
+  const opts=[...new Set(PLANS.map(p=>p.plan))];
+  $("#leadPlan").innerHTML=opts.map(o=>`<option>${esc(o)}</option>`).join("");
+}
+window.pickPlan=n=>{$("#leadPlan").value=n};
+async function loadPlans(){ try{PLANS=await post({action:"getPlans"})}catch(e){PLANS=FALLBACK} renderPricing(); }
+
+$("#leadForm").addEventListener("submit",async e=>{
+  e.preventDefault(); const b=$("#leadBtn"); const f=new FormData(e.target);
+  busy(b,true);
+  try{ await post({action:"addLead",data:Object.fromEntries(f)}); toast("Thank you! We will contact you shortly. 💪"); e.target.reset(); }
+  catch(err){ toast("Could not send. Please call 93843 79577",true) }
+  busy(b,false);
+});
+
+/* ======================= ROUTING ======================= */
+function route(){
+  const admin=location.hash==="#admin";
+  document.body.classList.toggle("is-admin",admin);
+  if(admin) initAdmin();
+}
+window.addEventListener("hashchange",route);
+$("#toSite").onclick=e=>{e.preventDefault();location.hash="#home"};
+
+/* ======================= ADMIN ======================= */
+let MEMBERS=[];
+function isAuthed(){return !!sessionStorage.getItem("bf_token")}
+function showApp(){ $("#loginBox").classList.toggle("hide",isAuthed()); $("#app").classList.toggle("hide",!isAuthed()); $("#logoutBtn").classList.toggle("hide",!isAuthed()) }
+function logout(){sessionStorage.removeItem("bf_token");showApp()}
+$("#logoutBtn").onclick=logout;
+$("#pw").addEventListener("keydown",e=>{if(e.key==="Enter")$("#loginBtn").click()});
+$("#loginBtn").onclick=async()=>{
+  const b=$("#loginBtn");busy(b,true);
+  try{const r=await post({action:"login",password:$("#pw").value});sessionStorage.setItem("bf_token",r.token);$("#pw").value="";showApp();loadAll()}
+  catch(e){toast(e.message,true)} busy(b,false);
+};
+let adminInit=false;
+function initAdmin(){ showApp(); if(!adminInit){adminInit=true;wireAdmin()} if(isAuthed()) loadAll() }
+
+function wireAdmin(){
+  $$("#side button").forEach(b=>b.onclick=()=>{ $$("#side button").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+    $$(".pane").forEach(p=>p.classList.remove("on"));$("#p-"+b.dataset.p).classList.add("on");
+    ({dash:loadDash,members:loadMembers,fees:loadFeeForm,remind:loadRemind,leads:loadLeads,reports:()=>{},plans:fillPlanSelects})[b.dataset.p]?.() });
+  ["mSearch","mStatus","mPlan","mGender"].forEach(id=>$("#"+id).addEventListener("input",loadMembers));
+  $("#addMemberBtn").onclick=()=>$("#mModal").classList.add("on");
+  $$("[data-close]").forEach(b=>b.onclick=()=>b.closest(".modal").classList.remove("on"));
+  $("#mmSave").onclick=saveMember;
+  ["fMember","fType","fPlan","fMonths","fDate"].forEach(id=>$("#"+id).addEventListener("change",quote));
+  $("#fMember").addEventListener("input",quote);
+  $("#fType").addEventListener("change",()=>$("#fPlanRow").classList.toggle("hide",$("#fType").value==="Balance"));
+  $("#fPlan").addEventListener("change",()=>fillMonths("#fPlan","#fMonths"));
+  $("#fPay").onclick=pay;
+  $("#rBtn").onclick=genReport; $("#eBtn").onclick=saveExpense; $("#spBtn").onclick=savePrice; $("#soBtn").onclick=saveOffer;
+  $("#spPlan").onchange=()=>fillMonths("#spPlan","#spMonths"); $("#soPlan").onchange=()=>fillMonths("#soPlan","#soMonths");
+  const now=new Date();
+  $("#rMonth").innerHTML=Array.from({length:12},(_,i)=>`<option value="${i+1}" ${i===now.getMonth()?"selected":""}>${new Date(2000,i,1).toLocaleString("en",{month:"long"})}</option>`).join("");
+  $("#rYear").innerHTML=[0,1,2].map(i=>`<option>${now.getFullYear()-i}</option>`).join("");
+  $("#fDate").value=today();
+}
+async function loadAll(){ await Promise.all([loadPlansAdmin(),loadDash()]) }
+async function loadPlansAdmin(){ try{PLANS=await post({action:"getPlans"})}catch(e){} fillPlanSelects(); }
+function fillPlanSelects(){
+  const names=[...new Set(PLANS.map(p=>p.plan))]; const o=names.map(n=>`<option>${esc(n)}</option>`).join("");
+  ["#fPlan","#spPlan","#soPlan"].forEach(s=>{const v=$(s).value;$(s).innerHTML=o;if(v)$(s).value=v});
+  $("#mPlan").innerHTML='<option value="">All plans</option>'+o;
+  fillMonths("#fPlan","#fMonths");fillMonths("#spPlan","#spMonths");fillMonths("#soPlan","#soMonths");
+}
+function fillMonths(planSel,monSel){
+  const ms=PLANS.filter(p=>p.plan===$(planSel).value).map(p=>p.months);
+  $(monSel).innerHTML=ms.map(m=>`<option value="${m}">${m===12?"12 months (1 year)":m+" month"+(m>1?"s":"")}</option>`).join("");
+}
+
+/* dashboard */
+async function loadDash(){
+  try{
+    const d=await api("dashboard");
+    $("#kpis").innerHTML=[
+      ["b","Total members",d.total],["g","Active",d.active],["y","Expiring (7d)",d.expiring],["r","Expired",d.expired],["b","New this month",d.newThisMonth],
+      ["g","This month income",inr(d.thisMonthIncome)],["b","Total value sold",inr(d.valueSold)],["g","Total collected",inr(d.collected)],["r","Pending dues",inr(d.pending)]
+    ].map(k=>`<div class="kpi ${k[0]}"><small>${k[1]}</small><b>${k[2]}</b></div>`).join("");
+    const max=Math.max(1,...d.monthlyIncome.map(m=>m.income));
+    $("#chart").innerHTML=d.monthlyIncome.map(m=>`<div class="bar"><em>${m.income?Math.round(m.income/100)/10+"k":""}</em><i style="height:${Math.max(2,m.income/max*150)}px"></i><span>${m.month.slice(5)}/${m.month.slice(2,4)}</span></div>`).join("");
+    const bars=(o,fmt)=>{const mx=Math.max(1,...Object.values(o));return Object.keys(o).map(k=>`<div class="rowb"><div><span>${esc(k)}</span><b>${fmt(o[k])}</b></div><i style="width:${o[k]/mx*100}%"></i></div>`).join("")||'<p class="muted">No data yet</p>'};
+    $("#planBars").innerHTML=bars(d.byPlan,v=>v); $("#modeBars").innerHTML=bars(d.byMode,inr);
+    $("#expList").innerHTML=d.expiringList.length?`<table><tr><th>ID</th><th>Name</th><th>Phone</th><th>Expiry</th><th></th></tr>${d.expiringList.map(m=>`<tr><td>${m.id}</td><td>${esc(m.name)}</td><td>${esc(m.phone)}</td><td>${fmtD(m.expiry)}</td><td><button class="btn btn-wa btn-sm" onclick="remindNow('${m.id}')">WhatsApp</button></td></tr>`).join("")}</table>`:'<p class="muted">Nobody is expiring in the next 7 days 🎉</p>';
+  }catch(e){toast(e.message,true)}
+}
+
+/* members */
+async function loadMembers(){
+  try{
+    MEMBERS=await api("listMembers",{search:$("#mSearch").value,status:$("#mStatus").value,plan:$("#mPlan").value,gender:$("#mGender").value});
+    $("#memList").innerHTML=MEMBERS.length?`<table><tr><th>ID</th><th>Name</th><th>Phone</th><th>Plan</th><th>Expiry</th><th>Balance</th><th>Status</th><th>Actions</th></tr>`+MEMBERS.map(m=>`<tr>
+      <td>${m.MemberId}</td><td><b>${esc(m.Name)}</b><br><span class="muted">${esc(m.Gender)}</span></td><td>${esc(m.Phone)}</td>
+      <td>${esc(m.Plan)||"-"}${m.DurationMonths?" · "+m.DurationMonths+"m":""}</td><td>${fmtD(m.ExpiryDate)}${m.DaysLeft!==null?`<br><span class="muted">${m.DaysLeft}d left</span>`:""}</td>
+      <td style="color:${m.Balance>0?"#ff6b6b":"inherit"}">${inr(m.Balance)}</td><td><span class="badge b-${m.Status}">${m.Status}</span></td>
+      <td style="white-space:nowrap"><button class="btn btn-primary btn-sm" onclick="goPay('${m.MemberId}')">Pay</button>
+      <button class="btn btn-ghost btn-sm" onclick="ledger('${m.MemberId}')">Ledger</button>
+      <button class="btn btn-wa btn-sm" onclick="remindNow('${m.MemberId}')">Remind</button>
+      <button class="btn btn-ghost btn-sm" onclick="togglePause('${m.MemberId}',${m.RemindersPaused===true||m.RemindersPaused==="TRUE"?"false":"true"})">${m.RemindersPaused===true||m.RemindersPaused==="TRUE"?"▶":"⏸"}</button></td></tr>`).join("")+"</table>":'<p class="muted">No members found.</p>';
+  }catch(e){toast(e.message,true)}
+}
+async function saveMember(){
+  const d={name:$("#mmName").value.trim(),phone:$("#mmPhone").value.trim(),gender:$("#mmGender").value,age:$("#mmAge").value,trainer:$("#mmTrainer").value,address:$("#mmAddr").value,notes:$("#mmNotes").value};
+  if(!d.name||d.phone.replace(/\D/g,"").length<10) return toast("Enter name and a valid phone",true);
+  const b=$("#mmSave");busy(b,true);
+  try{const r=await api("addMember",d);toast("Member "+r.memberId+" added");$("#mModal").classList.remove("on");$$("#mModal input").forEach(i=>i.value="");loadMembers();goPay(r.memberId)}
+  catch(e){toast(e.message,true)} busy(b,false);
+}
+async function ledger(id){
+  try{const r=await api("memberLedger",{memberId:id});
+    $("#lTitle").textContent=r.member.Name+" ("+id+")";
+    $("#lBody").innerHTML=r.payments.length?`<table><tr><th>Date</th><th>Receipt</th><th>Type</th><th>Paid</th><th>Balance</th><th></th></tr>${r.payments.map(p=>`<tr><td>${fmtD(p.Date)}</td><td>${p.ReceiptNo}</td><td>${p.Type}</td><td>${inr(p.AmountPaid)}</td><td>${inr(p.BalanceAfter)}</td><td><a href="${esc(p.PdfUrl)}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">PDF</a></td></tr>`).join("")}</table>`:'<p class="muted">No payments yet.</p>';
+    $("#lModal").classList.add("on")}catch(e){toast(e.message,true)}
+}
+async function togglePause(id,p){try{await api("toggleReminders",{memberId:id,paused:p});toast(p?"Reminders paused":"Reminders resumed");loadMembers()}catch(e){toast(e.message,true)}}
+async function remindNow(id){
+  try{const r=await api("sendReminderNow",{memberId:id}); if(r.status==="Sent")toast("Reminder sent on WhatsApp ✔"); else{toast("Opening WhatsApp…");window.open(r.link,"_blank")}}
+  catch(e){toast(e.message,true)}
+}
+
+/* fees */
+function loadFeeForm(){ fillPlanSelects(); loadMembersForSelect() }
+async function loadMembersForSelect(){
+  try{const l=await api("listMembers",{});MEMBERS=l;$("#memOpts").innerHTML=l.map(m=>`<option value="${m.MemberId} - ${esc(m.Name)}">${esc(m.Phone)}</option>`).join("")}catch(e){}
+}
+window.goPay=async id=>{
+  $$("#side button").forEach(x=>x.classList.toggle("on",x.dataset.p==="fees"));
+  $$(".pane").forEach(p=>p.classList.remove("on"));$("#p-fees").classList.add("on");
+  await loadMembersForSelect(); const m=MEMBERS.find(x=>x.MemberId===id);
+  $("#fMember").value=m?`${m.MemberId} - ${m.Name}`:id; $("#fType").value=m&&m.Plan?"Renewal":"New"; $("#fResult").innerHTML=""; quote();
+};
+const memId=()=>($("#fMember").value.match(/BF-\d+/)||[""])[0];
+async function quote(){
+  const q=$("#fQuote"), id=memId();
+  if(!id){q.textContent="Select a member to see the fee.";return}
+  const m=MEMBERS.find(x=>x.MemberId===id);
+  if($("#fType").value==="Balance"){q.innerHTML=`Pending balance for <b>${esc(m?.Name||id)}</b>: <b>${inr(m?.Balance)}</b>`;$("#fPaid").value=m?.Balance||"";return}
+  try{
+    const r=await api("getQuote",{plan:$("#fPlan").value,months:$("#fMonths").value,date:$("#fDate").value,memberId:$("#fType").value==="Renewal"?id:null});
+    q.innerHTML=`Plan fee: ${inr(r.listPrice)}${r.discount?` − offer ${inr(r.discount)} (${esc(r.offerLabel||"")})`:""}<br>Net fee: <b>${inr(r.netFee)}</b>${m&&m.Balance>0?` + previous balance ${inr(m.Balance)}`:""}<br>Valid <b>${fmtD(r.validFrom)}</b> → <b>${fmtD(r.validTill)}</b>${r.bonusMonths?` (includes ${r.bonusMonths} bonus month)`:""}`;
+    if(!$("#fPaid").dataset.touched) $("#fPaid").value=r.netFee;
+  }catch(e){q.textContent=e.message}
+}
+$("#fPaid").addEventListener("input",e=>e.target.dataset.touched=1);
+async function pay(){
+  const id=memId(); if(!id) return toast("Select a member",true);
+  const d={memberId:id,type:$("#fType").value,plan:$("#fPlan").value,months:$("#fMonths").value,amountPaid:$("#fPaid").value,mode:$("#fMode").value,date:$("#fDate").value};
+  const b=$("#fPay");busy(b,true);
+  try{const r=await api("addPayment",d);
+    $("#fResult").innerHTML=`<div class="quote" style="border-color:var(--ok)">✅ Receipt <b>${r.receiptNo}</b> saved. Valid till <b>${fmtD(r.validTill)}</b>. Balance: <b>${inr(r.balance)}</b><br>WhatsApp: ${esc(r.whatsapp)}<br><br>
+      <a class="btn btn-primary btn-sm" href="${esc(r.pdfUrl)}" target="_blank" rel="noopener">Open receipt PDF</a> <a class="btn btn-wa btn-sm" href="${esc(r.whatsappLink)}" target="_blank" rel="noopener">Send on WhatsApp</a></div>`;
+    $("#fPaid").value="";delete $("#fPaid").dataset.touched;toast("Payment saved");
+  }catch(e){toast(e.message,true)} busy(b,false);
+}
+
+/* reminders / leads / reports / plans */
+async function loadRemind(){
+  try{const l=await api("upcomingReminders");
+    $("#remList").innerHTML=l.length?`<table><tr><th>Send on</th><th>Member</th><th>Type</th><th>Phone</th><th>Status</th><th></th></tr>${l.map(r=>`<tr><td>${fmtD(r.sendOn)}</td><td>${esc(r.name)} <span class="muted">${r.memberId}</span></td><td>${r.type}</td><td>${esc(r.phone)}</td><td>${r.paused?"⏸ Paused":"Scheduled"}</td><td><button class="btn btn-wa btn-sm" onclick="remindNow('${r.memberId}')">Send now</button></td></tr>`).join("")}</table>`:'<p class="muted">No reminders in the next 14 days.</p>'}
+  catch(e){toast(e.message,true)}
+}
+async function loadLeads(){
+  try{const l=await api("listLeads");const rows=[...l].reverse();
+    $("#leadList").innerHTML=rows.length?`<table><tr><th>Date</th><th>Name</th><th>Phone</th><th>Plan</th><th>Goal</th><th></th></tr>${rows.map(r=>`<tr><td>${esc(String(r.Date).slice(0,10))}</td><td>${esc(r.Name)}</td><td>${esc(r.Phone)}</td><td>${esc(r.Plan)}</td><td>${esc(r.Goal)}</td><td><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/91${String(r.Phone).replace(/\D/g,"").slice(-10)}">WhatsApp</a></td></tr>`).join("")}</table>`:'<p class="muted">No enquiries yet.</p>'}
+  catch(e){toast(e.message,true)}
+}
+async function genReport(){
+  const b=$("#rBtn");busy(b,true);
+  try{const r=await api("monthlyReport",{year:$("#rYear").value,month:$("#rMonth").value});
+    $("#rResult").innerHTML=`<div class="quote">Income <b>${inr(r.income)}</b> · Expenses <b>${inr(r.expense)}</b> · Net <b>${inr(r.net)}</b><br><br><a class="btn btn-primary btn-sm" href="${esc(r.pdfUrl)}" target="_blank" rel="noopener">Open PDF report</a></div>`}
+  catch(e){toast(e.message,true)} busy(b,false);
+}
+async function saveExpense(){
+  if(!$("#eAmt").value) return toast("Enter amount",true);
+  try{await api("addExpense",{category:$("#eCat").value,amount:$("#eAmt").value,note:$("#eNote").value,date:today()});toast("Expense saved");$("#eAmt").value="";$("#eNote").value=""}catch(e){toast(e.message,true)}
+}
+async function savePrice(){
+  if(!$("#spPrice").value) return toast("Enter price",true);
+  try{await api("savePlan",{plan:$("#spPlan").value,months:$("#spMonths").value,price:$("#spPrice").value});toast("Price updated");loadPlansAdmin();$("#spPrice").value=""}catch(e){toast(e.message,true)}
+}
+async function saveOffer(){
+  const d={plan:$("#soPlan").value,months:$("#soMonths").value,offerPrice:$("#soPrice").value,startDate:$("#soStart").value,endDate:$("#soEnd").value,label:$("#soLabel").value};
+  if(!d.offerPrice||!d.startDate||!d.endDate) return toast("Fill price and dates",true);
+  try{await api("saveOffer",d);toast("Offer saved");loadPlansAdmin()}catch(e){toast(e.message,true)}
+}
+
+/* ======================= START ======================= */
+applyLang(); loadPlans(); route();
+</script>
+</body>
+</html>
